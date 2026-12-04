@@ -64,7 +64,7 @@ Contains topologies you can run in Containerlab.
 Contains topologies you can run in Cisco CML.
 
 <!-- CML_STATS_START -->
-**Total CML Labs: 535**
+**Total CML Labs: 534**
 
 | Category | Labs |
 |----------|------|
@@ -74,8 +74,8 @@ Contains topologies you can run in Cisco CML.
 | DMVPN | 27 |
 | EIGRP | 32 |
 | Etherchannel | 3 |
-| IP Routing | 13 |
-| IP Services | 5 |
+| IP Routing | 22 |
+| IP Services | 31 |
 | IPSec | 8 |
 | IPv6 | 27 |
 | IS-IS | 12 |
@@ -83,8 +83,6 @@ Contains topologies you can run in Cisco CML.
 | Labs | 7 |
 | MPLS | 51 |
 | Multicast | 29 |
-| Network Management | 4 |
-| Network Services | 45 |
 | OSPF | 55 |
 | Programmability | 10 |
 | Quality of Service | 8 |
@@ -92,10 +90,12 @@ Contains topologies you can run in Cisco CML.
 | Redistribution | 5 |
 | SD-WAN | 1 |
 | Security | 26 |
-| Switching | 38 |
+| Switching | 39 |
+| System Management | 9 |
 | Templates | 24 |
 | Troubleshooting | 6 |
 | VXLAN | 7 |
+| Wide Area Network | 3 |
 <!-- CML_STATS_END -->
 
 ## VIRL
